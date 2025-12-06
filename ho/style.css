@@ -1,0 +1,16 @@
+body {
+  background-color: #000;       /* Fondo negro */
+  display: flex;                /* Activa Flexbox para centrar contenido */
+  align-items: center;          /* Centra verticalmente el texto */
+  justify-content: center;      /* Centra horizontalmente el texto */
+  height: 100vh;                /* Ocupa el 100% de la altura de la pantalla */
+}
+
+
+.texto {
+  color: white;                           /* Color blanco del texto */
+  font-size: 150px;                       /* El tamaño del texto */
+  paint-order: stroke fill;               /* Dibuja primero el borde y luego el relleno */
+  -webkit-text-stroke-color: aqua;        /* Color del borde del texto */
+  -webkit-text-stroke-width: 10px;         /* Grosor del borde del texto */
+}
